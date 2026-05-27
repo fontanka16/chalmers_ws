@@ -1,0 +1,49 @@
+{
+    "data": [
+        {
+            "folio_field": "legacyIdentifier",
+            "legacy_field": "NationalID",
+            "value": null
+        },
+        {
+            "folio_field": "externalSystemId",
+            "legacy_field": "GUID",
+            "value": null
+        },
+        {
+            "folio_field": "username",
+            "legacy_field": "Username",
+            "value": null
+        },
+        {
+            "folio_field": "barcode",
+            "legacy_field": "GUID",
+            "value": null
+        },
+        {
+            "folio_field": "patronGroup",
+            "legacy_field": "Occupation",
+            "value": null
+        },
+        {
+            "folio_field": "active",
+            "legacy_field": "leif",
+            "value": true
+        },
+        {
+            "folio_field": "personal.lastName",
+            "legacy_field": "Surname",
+            "value": null
+        },
+        {
+            "folio_field": "personal.firstName",
+            "legacy_field": "GivenName",
+            "value": null
+        },
+        {
+            "folio_field": "personal.email",
+            "legacy_field": "EmailAddress",
+            "value": "test@example.com"
+        }
+    ]
+}

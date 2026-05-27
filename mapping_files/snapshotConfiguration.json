@@ -1,0 +1,25 @@
+{
+    "libraryInformation": {
+        "tenantId": "diku",
+        "multiFieldDelimiter": "<^>",
+        "okapiUrl": "https://folio-snapshot-okapi.dev.folio.org",
+        "okapiUsername": "diku_admin",
+        "logLevelDebug": false,
+        "libraryName": "Example Library",
+        "folioRelease": "sunflower",
+        "addTimeStampToFileNames": false,
+        "iterationIdentifier": "iteration_1"
+    },
+    "migrationTasks": [
+        {
+            "name": "transform_users",
+            "migrationTaskType": "UserTransformer",
+            "useGroupMap": true,
+            "groupMapPath": "userGroupMappings.tsv",
+            "userMappingFileName": "userMapping.json",
+            "userFile": {
+                "file_name": "MockedPatronExport.tsv"
+            }
+        }
+    ]
+}
